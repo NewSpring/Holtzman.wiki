@@ -9,6 +9,7 @@ To ensure a clean build containing the code that you want, clean up your environ
 ```bash
 rm -rf .meteor/local
 rm -rf .build
+rm -rf node_modules && npm install
 ```
 
 ### 2. Meteor Settings
