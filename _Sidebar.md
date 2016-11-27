@@ -4,5 +4,4 @@
 - Deploy
   - [Server](./Server)
   - [Alpha](./Alpha)
-  - Beta
-  - Production
+  - [Beta & Production](./BetaAndProduction)
