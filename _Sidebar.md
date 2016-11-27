@@ -1,6 +1,6 @@
 [Native Deploys](./Native-Deploys)
 
-- Build
+- [Build](./Build)
 - Deploy
   - Alpha
   - Beta
