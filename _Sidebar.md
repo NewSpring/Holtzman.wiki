@@ -1,4 +1,4 @@
-[Native Deploys](./Native%20Deploys)
+[Native Deploys](./Native-Deploys)
 
 - Build
   - iOS
