@@ -2,6 +2,7 @@
 
 - [Build](./Build)
 - Deploy
+  - [Server](./Server)
   - Alpha
   - Beta
   - Production
