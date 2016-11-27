@@ -1,5 +1,3 @@
-# Native Deploys
-
 In addition to deploying on the web, Holtzman can be used to target multiple devices and app stores using the Cordova web view. Using the meteor build tool, we currently generate two different native versions of the app: one for iOS, and one for Android. We currently automate this process using [launch](https://github.com/NewSpring/meteor-launch).
 
 #### Android
