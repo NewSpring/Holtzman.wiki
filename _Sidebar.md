@@ -1,4 +1,4 @@
-[Native Deploys](NativeDeploys.md)
+[Native Deploys](./NativeDeploys.md)
 
 - Build
   - iOS
