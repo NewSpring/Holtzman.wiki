@@ -3,6 +3,6 @@
 - [Build](./Build)
 - Deploy
   - [Server](./Server)
-  - Alpha
+  - [Alpha](./Alpha)
   - Beta
   - Production
