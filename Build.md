@@ -89,6 +89,8 @@ Basically, the android APKs aren't always generated for some reason. You can get
 ./.build/android/project/cordova/build --release
 mv ./.build/android/project/build/outputs/apk/project-armv7-release-unsigned.apk ./.build/android/project/build/outputs/apk/android-armv7-release-unsigned.apk
 mv ./.build/android/project/build/outputs/apk/project-x86-release-unsigned.apk ./.build/android/project/build/outputs/apk/android-x86-release-unsigned.apk
+rm .build/android/project/AndroidManifest.xml
+mv .meteor/local/cordova-build/platforms/android/AndroidManifest.xml ./.build/android/project
 ```
 
 ...or, by just running the launch build command a second time. Hopefully, Meteor will be able to fix this issue, but if not we should add it in to the launch project to simplify things.
