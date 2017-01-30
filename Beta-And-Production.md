@@ -41,18 +41,21 @@ After doing a build, and updating the server, open the Xcode project generated.
 5. Ensure version and build numbers are correct
 6. "Automatically manage signing" should be unchecked
 7. Signing Debug and Signing Release should be "DIST: [bundle Identifier]"
-8. Click "Info" in top nav bar
-9. Each of these should have a description like "Profile Picture Upload":
+8. Click "Capabilities" in top nav bar
+9. Ensure Associated Domains is on
+10. Ensure all supported sites are listed as domains (applinks:newspring.cc, etc)
+11. Click "Info" in top nav bar
+12. Each of these should have a description like "Profile Picture Upload":
   - Privacy - Camera Usage Description
   - Privacy - Photo Library Usage Description
   - Privacy - Location When In Use Usage Description
-10. Next to the Play and Stop button of Xcode, ensure "Newspring -> Generic iOS Device" is selected
-11. Click "Produce -> Archive" from the system nav bar
-12. When done, the Organizer should open in a new window, or you can select it from the "Window" dropdown in the system toolbar
-13. Click on the archive just generated
-14. Click "Upload to App Store"
-15. Select "NewSpring Church" as the development team
-16. Click "Upload"
+13. Next to the Play and Stop button of Xcode, ensure "Newspring -> Generic iOS Device" is selected
+14. Click "Produce -> Archive" from the system nav bar
+15. When done, the Organizer should open in a new window, or you can select it from the "Window" dropdown in the system toolbar
+16. Click on the archive just generated
+17. Click "Upload to App Store"
+18. Select "NewSpring Church" as the development team
+19. Click "Upload"
 
 From here, you can use the iTunes Connect interface to distribute the app for internal testing, external testing, or submit a new version for review.
 
