@@ -1,4 +1,4 @@
-Because we work on the app constantly and need to test things pretty regularly it's imperative that we have a good development cycle. In most cases we work on a two week sprint and our *Product Owner* needs to review and approve tasks as we complete them. The follow outlines the appropriate steps for creating and adding to a **Release Candidate PR* for deployment.
+Because we work on the app constantly and need to test things pretty regularly it's imperative that we have a good development cycle. In most cases we work on a two week sprint and our *Product Owner* needs to review and approve tasks as we complete them. The follow outlines the appropriate steps for creating and adding to a **Release Candidate PR** for deployment.
 
 - Note: you must have Github's `hub` tool installed for this to work. Following the [installation](https://github.com/github/hub#installation) instructions for your environment. You should also [alias](https://github.com/github/hub#aliasing) `hub` to `git`.
 
