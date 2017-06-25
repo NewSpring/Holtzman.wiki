@@ -1,7 +1,2 @@
 [Native Deploys](./Native-Deploys)
-
-- [Build](./Build)
-- Deploy
-  - [Server](./Server)
-  - [Alpha](./Alpha)
-  - [Beta & Production](./Beta-And-Production)
+[Creating a Release Candidate](./Creating-a-Release-Candidate)
